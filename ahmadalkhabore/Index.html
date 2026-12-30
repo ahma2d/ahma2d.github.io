@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Ahmad Alkhabore — Senior QA Engineer and Technical Writer of Business Analysis. 5+ years testing web and mobile products for remote teams in the UAE, Türkiye, and Germany.">
+<link rel="icon" href="data:,">
+<title>Ahmad Alkhabore — Senior QA Engineer &amp; Technical Writer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#050a16; --bg2:#081120;
+  --surface:rgba(255,255,255,.045); --surface2:rgba(255,255,255,.08);
+  --ink:#f2f6fd; --muted:#a3b4cd; --faint:#7186a5;
+  --line:rgba(163,180,205,.16);
+  --mint:#2ee6a8; --cyan:#38c8f0; --violet:#8b7cff; --amber:#ffb454;
+  --grad:linear-gradient(92deg,var(--mint),var(--cyan) 52%,var(--violet));
+  --radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+::selection{background:var(--mint);color:#04241a}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.display{font-family:"Bricolage Grotesque","Manrope",sans-serif}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:50;background:rgba(5,10,22,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:16px;min-height:62px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;text-decoration:none;letter-spacing:-.01em;font-size:16.5px}
+.monogram{width:38px;height:38px;border-radius:11px;background:var(--grad);color:#04150f;display:grid;place-items:center;font-size:14px;font-weight:800;flex:none;box-shadow:0 6px 22px rgba(46,230,168,.35)}
+.nav-links{margin-left:auto;display:flex;gap:2px;align-items:center}
+.nav-links a{text-decoration:none;font-weight:600;font-size:14.5px;color:var(--muted);padding:9px 12px;border-radius:10px;min-height:38px;display:inline-flex;align-items:center;transition:color .2s,background .2s}
+.nav-links a:hover{color:var(--ink);background:var(--surface2)}
+.nav-cta{background:var(--mint);color:#04241a!important;font-weight:800!important;margin-left:8px;box-shadow:0 6px 22px rgba(46,230,168,.3)}
+.nav-cta:hover{background:#54efbc}
+@media(max-width:680px){.nav-links a:not(.nav-cta){display:none}.brand span.name{display:none}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 520px at 88% -10%,rgba(139,124,255,.24),transparent 62%),
+    radial-gradient(820px 560px at -12% 8%,rgba(46,230,168,.17),transparent 60%),
+    radial-gradient(700px 500px at 55% 115%,rgba(56,200,240,.13),transparent 62%),
+    linear-gradient(180deg,var(--bg2),var(--bg));
+}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(163,180,205,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(163,180,205,.055) 1px,transparent 1px);
+  background-size:54px 54px;
+  -webkit-mask-image:radial-gradient(ellipse 90% 80% at 50% 32%,#000 30%,transparent 78%);
+          mask-image:radial-gradient(ellipse 90% 80% at 50% 32%,#000 30%,transparent 78%);
+}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s;
+  background:radial-gradient(480px circle at var(--mx,50%) var(--my,30%),rgba(46,230,168,.09),transparent 65%)}
+.hero:hover::after{opacity:1}
+.hero-in{display:grid;grid-template-columns:1.18fr .82fr;gap:48px;padding:74px 22px 66px;position:relative;z-index:1;align-items:center}
+@media(max-width:900px){.hero-in{grid-template-columns:1fr;padding-top:48px;padding-bottom:50px;gap:38px}}
+.avail{display:inline-flex;align-items:center;gap:9px;background:rgba(46,230,168,.1);border:1px solid rgba(46,230,168,.42);color:#8df0cb;padding:8px 15px;border-radius:999px;font-size:13px;font-weight:700}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--mint);flex:none;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(46,230,168,.5)}70%{box-shadow:0 0 0 9px rgba(46,230,168,0)}100%{box-shadow:0 0 0 0 rgba(46,230,168,0)}}
+h1{font-size:clamp(52px,8.4vw,96px);line-height:.98;letter-spacing:-.028em;margin:24px 0 6px;font-weight:800;text-transform:uppercase}
+h1 .line2{display:block}
+.role-line{font-size:clamp(19px,2.7vw,26px);font-weight:700;margin:14px 0 18px;min-height:1.45em}
+.role-line .prefix{color:var(--faint);font-weight:600}
+#rotator{display:inline-block;color:var(--mint);transition:opacity .32s ease,transform .32s ease}
+#rotator.swap{opacity:0;transform:translateY(9px)}
+.lede{color:var(--muted);font-size:17.5px;max-width:55ch;margin:0 0 30px}
+.lede strong{color:var(--ink)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:52px;padding:13px 24px;border-radius:14px;font-weight:800;font-size:15.5px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.btn-primary{background:var(--grad);color:#04150f;box-shadow:0 10px 34px rgba(46,230,168,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 42px rgba(46,230,168,.42)}
+.btn-ghost{background:rgba(255,255,255,.04);color:var(--ink);border-color:rgba(163,180,205,.38)}
+.btn-ghost:hover{border-color:var(--mint);transform:translateY(-2px)}
+.hero-meta{margin-top:28px;color:var(--faint);font-size:14px;font-weight:600;display:flex;gap:8px 22px;flex-wrap:wrap}
+.hero-meta span{display:inline-flex;align-items:center;gap:7px}
+.hero-meta svg{color:var(--mint);flex:none}
+
+/* quality panel */
+.panel{background:linear-gradient(160deg,rgba(255,255,255,.075),rgba(255,255,255,.028));border:1px solid rgba(163,180,205,.26);border-radius:26px;padding:24px;backdrop-filter:blur(8px);box-shadow:0 30px 70px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.09);position:relative}
+.panel::before{content:"";position:absolute;inset:-1px;border-radius:26px;padding:1px;background:linear-gradient(150deg,rgba(46,230,168,.55),transparent 38%,transparent 62%,rgba(139,124,255,.5));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:15px;border-bottom:1px solid var(--line)}
+.panel-head .t{font-weight:800;font-size:15.5px;display:flex;align-items:center;gap:9px}
+.panel-head .dots{display:flex;gap:6px}
+.panel-head .dots i{width:10px;height:10px;border-radius:50%;display:block}
+.pass{font-family:"JetBrains Mono",monospace;font-size:11.5px;font-weight:700;color:#04241a;background:var(--mint);padding:5px 11px;border-radius:999px;letter-spacing:.07em;box-shadow:0 4px 16px rgba(46,230,168,.4)}
+.check{display:flex;gap:13px;padding:15px 0;border-bottom:1px dashed rgba(163,180,205,.16);align-items:flex-start;opacity:0;transform:translateX(14px);animation:checkIn .55s ease forwards}
+.check:nth-of-type(2){animation-delay:.35s}.check:nth-of-type(3){animation-delay:.7s}
+.check:nth-of-type(4){animation-delay:1.05s}.check:nth-of-type(5){animation-delay:1.4s;border-bottom:0}
+@keyframes checkIn{to{opacity:1;transform:none}}
+.tick{flex:none;width:26px;height:26px;border-radius:50%;background:rgba(46,230,168,.16);border:1px solid rgba(46,230,168,.5);color:var(--mint);display:grid;place-items:center;margin-top:1px}
+.check b{display:block;font-size:15px;line-height:1.35}
+.check span{color:var(--muted);font-size:13.5px;line-height:1.5;display:block;margin-top:2px}
+.check .st{margin-left:auto;font-family:"JetBrains Mono",monospace;font-size:10.5px;font-weight:700;color:var(--mint);letter-spacing:.08em;padding-top:5px;flex:none}
+.gate{margin-top:14px}
+.gate-row{display:flex;justify-content:space-between;font-family:"JetBrains Mono",monospace;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--faint);margin-bottom:8px}
+.gate-row b{color:var(--mint)}
+.bar{height:8px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:99px;background:var(--grad);animation:fill 1.9s .3s cubic-bezier(.22,.8,.3,1) forwards}
+@keyframes fill{to{width:100%}}
+.panel-metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.metric{background:rgba(5,10,22,.45);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.metric b{font-family:"Bricolage Grotesque",sans-serif;font-size:27px;display:block;line-height:1.05}
+.metric span{color:var(--faint);font-size:12px;font-weight:700;line-height:1.4;display:block;margin-top:3px}
+
+/* ---------- marquee ---------- */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.022);overflow:hidden;padding:17px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq-track{display:flex;gap:0;width:max-content;animation:mq 34s linear infinite}
+.marquee:hover .mq-track{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.mq-set{display:flex;align-items:center;flex:none}
+.mq-set span{font-family:"Bricolage Grotesque",sans-serif;font-weight:700;font-size:17px;letter-spacing:.01em;padding:0 20px;white-space:nowrap;color:#c9d6ea}
+.mq-set i{color:var(--mint);font-style:normal;font-size:13px}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding-top:44px}
+@media(max-width:840px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;position:relative;overflow:hidden;transition:transform .25s ease,border-color .25s ease}
+.stat:hover{transform:translateY(-4px);border-color:rgba(46,230,168,.45)}
+.stat::after{content:"";position:absolute;inset:auto -30px -46px auto;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(46,230,168,.16),transparent 68%)}
+.stat b{font-family:"Bricolage Grotesque",sans-serif;font-size:40px;letter-spacing:-.02em;display:block;line-height:1.05}
+.stat b em{font-style:normal;color:var(--mint)}
+.stat span{color:var(--muted);font-size:13.5px;font-weight:600;display:block;margin-top:5px}
+
+/* ---------- sections ---------- */
+section{padding:86px 0 4px}
+.sec-head{max-width:70ch;margin-bottom:36px;position:relative}
+.sec-index{font-family:"JetBrains Mono",monospace;font-size:13px;font-weight:700;color:var(--mint);letter-spacing:.12em;margin:0 0 12px}
+.sec-index::after{content:"";display:inline-block;vertical-align:middle;width:52px;height:1px;background:linear-gradient(90deg,var(--mint),transparent);margin-left:14px}
+h2{font-size:clamp(32px,4.6vw,50px);letter-spacing:-.022em;line-height:1.08;margin:0 0 13px;font-weight:800}
+.sec-head p.sub{color:var(--muted);margin:0;font-size:17px;max-width:62ch}
+
+/* statement */
+.statement{padding:96px 0 8px;text-align:left}
+.statement p{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(30px,4.8vw,54px);font-weight:700;line-height:1.16;letter-spacing:-.02em;margin:0;max-width:20ch}
+.statement p .dim{color:var(--faint)}
+
+/* ---------- bento services ---------- */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.service{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;position:relative;overflow:hidden;transition:transform .25s ease,border-color .25s ease}
+.service:hover{transform:translateY(-4px)}
+.service::before{content:"";position:absolute;inset:0;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.07),transparent 65%);pointer-events:none}
+.service:hover::before{opacity:1}
+.service.s-a{grid-column:span 4}.service.s-b{grid-column:span 2}
+.service.s-c{grid-column:span 2}.service.s-d{grid-column:span 4}
+@media(max-width:820px){.service{grid-column:span 6!important}}
+.service:hover{border-color:rgba(46,230,168,.4)}
+.service .ic{width:50px;height:50px;border-radius:15px;display:grid;place-items:center;margin-bottom:17px;color:#04150f}
+.ic-mint{background:linear-gradient(140deg,#2ee6a8,#17b98a);box-shadow:0 10px 26px rgba(46,230,168,.32)}
+.ic-cyan{background:linear-gradient(140deg,#38c8f0,#1d8fd0);box-shadow:0 10px 26px rgba(56,200,240,.3)}
+.ic-violet{background:linear-gradient(140deg,#a99aff,#7c68f5);box-shadow:0 10px 26px rgba(139,124,255,.32)}
+.ic-amber{background:linear-gradient(140deg,#ffb454,#f08a1d);box-shadow:0 10px 26px rgba(255,180,84,.3)}
+.service h3{margin:0 0 8px;font-size:21px;letter-spacing:-.01em}
+.service p{margin:0;color:var(--muted);font-size:15.5px;max-width:58ch}
+.service .ghost-num{position:absolute;top:6px;right:20px;font-family:"Bricolage Grotesque",sans-serif;font-size:74px;font-weight:800;color:transparent;-webkit-text-stroke:1px rgba(163,180,205,.22);line-height:1;pointer-events:none}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative;display:grid;gap:18px;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:9px;top:14px;bottom:14px;width:2px;border-radius:2px;background:linear-gradient(180deg,var(--mint),var(--cyan),var(--violet));opacity:.55}
+.job{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px;position:relative;transition:border-color .25s ease,transform .25s ease}
+.job:hover{border-color:rgba(56,200,240,.45);transform:translateX(4px)}
+.job::before{content:"";position:absolute;left:-34px;top:38px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:3px solid var(--mint);box-shadow:0 0 0 5px rgba(46,230,168,.14),0 0 18px rgba(46,230,168,.5)}
+.job:nth-child(2)::before{border-color:var(--cyan);box-shadow:0 0 0 5px rgba(56,200,240,.14),0 0 18px rgba(56,200,240,.5)}
+.job:nth-child(3)::before{border-color:var(--violet);box-shadow:0 0 0 5px rgba(139,124,255,.16),0 0 18px rgba(139,124,255,.55)}
+.job-top{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;justify-content:space-between;margin-bottom:4px}
+.job-when{font-family:"JetBrains Mono",monospace;font-size:12.5px;font-weight:700;color:var(--mint);letter-spacing:.06em}
+.job:nth-child(2) .job-when{color:var(--cyan)}
+.job:nth-child(3) .job-when{color:#b3a8ff}
+.job-where{color:var(--faint);font-size:13.5px;font-weight:700}
+.job h3{margin:2px 0 0;font-size:clamp(21px,3vw,27px);letter-spacing:-.015em;line-height:1.2}
+.job .org{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(26px,3.6vw,36px);font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.job .org-note{color:var(--muted);font-size:15px;margin:6px 0 16px;max-width:72ch}
+.job ul{margin:0;padding:0;list-style:none;color:var(--muted);font-size:15.5px;display:grid;gap:9px;max-width:78ch}
+.job ul li{padding-left:26px;position:relative}
+.job ul li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;border-radius:2px;background:var(--mint);transform:rotate(45deg)}
+.job ul strong{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:19px}
+.chip{font-size:12.5px;font-weight:700;background:rgba(255,255,255,.05);border:1px solid var(--line);padding:6px 12px;border-radius:999px;color:var(--muted)}
+@media(max-width:640px){.timeline{padding-left:26px}.job{padding:23px}.job::before{left:-26px;width:16px;height:16px}.timeline::before{left:7px}}
+
+/* ---------- projects ---------- */
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px}
+.filter{min-height:44px;padding:10px 19px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font:inherit;font-weight:700;font-size:14px;cursor:pointer;transition:all .2s ease}
+.filter:hover{color:var(--ink);border-color:rgba(46,230,168,.5)}
+.filter[aria-pressed="true"]{background:var(--mint);color:#04241a;border-color:var(--mint);box-shadow:0 8px 24px rgba(46,230,168,.3)}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:880px){.projects{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.projects{grid-template-columns:1fr}}
+.project{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;position:relative;overflow:hidden;transition:transform .25s ease,border-color .25s ease;animation:projIn .45s ease both}
+@keyframes projIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.project:hover{transform:translateY(-5px)}
+.project::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--grad);opacity:0;transition:opacity .25s}
+.project:hover::after{opacity:1}
+.project[data-cat="reservation"]:hover{border-color:rgba(46,230,168,.5)}
+.project[data-cat="ecommerce"]:hover{border-color:rgba(56,200,240,.5)}
+.project[data-cat="marketing"]:hover{border-color:rgba(139,124,255,.55)}
+.project[data-cat="freelance"]:hover{border-color:rgba(255,180,84,.55)}
+.project .num{position:absolute;top:14px;right:20px;font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:700;color:var(--faint)}
+.project .cat{font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:700;letter-spacing:.11em;text-transform:uppercase}
+.project[data-cat="reservation"] .cat{color:var(--mint)}
+.project[data-cat="ecommerce"] .cat{color:var(--cyan)}
+.project[data-cat="marketing"] .cat{color:#b3a8ff}
+.project[data-cat="freelance"] .cat{color:var(--amber)}
+.project h3{margin:9px 0 6px;font-size:20px;letter-spacing:-.01em}
+.project p{margin:0;color:var(--muted);font-size:14.5px}
+.project[hidden]{display:none}
+
+/* ---------- process ---------- */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative}
+@media(max-width:880px){.process{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.process{grid-template-columns:1fr}}
+.step{padding:26px 4px 6px;border-top:2px solid var(--line);position:relative}
+.step::before{content:"";position:absolute;top:-2px;left:0;width:44px;height:2px;background:var(--grad)}
+.step .n{font-family:"Bricolage Grotesque",sans-serif;font-size:44px;font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(46,230,168,.65)}
+.step:nth-child(2) .n{-webkit-text-stroke-color:rgba(56,200,240,.7)}
+.step:nth-child(3) .n{-webkit-text-stroke-color:rgba(139,124,255,.75)}
+.step:nth-child(4) .n{-webkit-text-stroke-color:rgba(255,180,84,.75)}
+.step h3{margin:13px 0 6px;font-size:18.5px}
+.step p{margin:0;color:var(--muted);font-size:14.5px}
+
+/* ---------- skills ---------- */
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:880px){.skill-grid{grid-template-columns:1fr}}
+.skill-col{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.skill-col h3{margin:0 0 17px;font-size:17px;display:flex;align-items:center;gap:10px}
+.skill-col h3 i{width:9px;height:9px;border-radius:3px;transform:rotate(45deg);flex:none}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:13.5px;font-weight:600;background:rgba(255,255,255,.055);border:1px solid var(--line);color:#d5e0f0;padding:7px 13px;border-radius:999px;transition:all .18s ease;cursor:default}
+.tag:hover{background:rgba(46,230,168,.14);border-color:rgba(46,230,168,.55);color:#fff;transform:translateY(-2px)}
+
+/* ---------- education ---------- */
+.two{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;position:relative;overflow:hidden}
+.card.edu{background:linear-gradient(150deg,rgba(139,124,255,.14),rgba(255,255,255,.03) 55%)}
+.card h3{margin:0 0 7px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.card .big{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(25px,3.4vw,33px);font-weight:800;letter-spacing:-.02em;line-height:1.12;margin:0 0 9px}
+.gpa{display:inline-flex;align-items:baseline;gap:8px;margin-top:18px;background:rgba(5,10,22,.45);border:1px solid var(--line);border-radius:14px;padding:11px 17px}
+.gpa b{font-family:"Bricolage Grotesque",sans-serif;font-size:24px;color:var(--mint)}
+.gpa span{color:var(--faint);font-size:12.5px;font-weight:700}
+.lang{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px dashed var(--line);font-size:15px;align-items:baseline}
+.lang:last-child{border-bottom:0;padding-bottom:0}
+.lang b{font-weight:800;flex:none}
+.lang span{color:var(--muted);font-weight:600;text-align:right}
+
+/* ---------- contact ---------- */
+.contact{position:relative;overflow:hidden;border:1px solid rgba(163,180,205,.24);border-radius:30px;padding:58px 48px;margin:92px 0 30px;
+  background:
+    radial-gradient(640px 380px at 92% -20%,rgba(139,124,255,.3),transparent 62%),
+    radial-gradient(560px 380px at -8% 115%,rgba(46,230,168,.24),transparent 62%),
+    linear-gradient(160deg,#0a1730,#060d1e)}
+.contact::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(163,180,205,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(163,180,205,.05) 1px,transparent 1px);
+  background-size:46px 46px;
+  -webkit-mask-image:radial-gradient(ellipse 85% 90% at 30% 40%,#000 25%,transparent 75%);
+          mask-image:radial-gradient(ellipse 85% 90% at 30% 40%,#000 25%,transparent 75%)}
+.contact>*{position:relative;z-index:1}
+.contact h2{font-size:clamp(36px,5.6vw,64px);max-width:15ch}
+.contact p.lead{color:var(--muted);max-width:58ch;font-size:17px;margin:0}
+.contact .hero-actions{margin-top:30px}
+.copy-note{font-size:13.5px;color:#8df0cb;font-weight:700;min-height:20px;margin:14px 0 0}
+@media(max-width:640px){.contact{padding:38px 24px}.contact .btn{width:100%;justify-content:center}}
+footer{color:var(--faint);font-size:14px;padding:10px 0 38px;display:flex;gap:8px 22px;flex-wrap:wrap;justify-content:space-between}
+footer a{font-weight:700;text-decoration:none;padding:6px 0;display:inline-block;color:var(--muted)}
+footer a:hover{color:var(--mint)}
+
+/* ---------- reveal ---------- */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.25,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;transition-duration:.001s!important}
+  .mq-track{animation:none}
+  .js .rv{opacity:1;transform:none}
+  .check{opacity:1;transform:none}
+  .bar i{width:100%}
+}
+@media print{
+  nav,.filters,.hero-actions,.copy-note,.marquee{display:none}
+  body{background:#fff;color:#111}
+  section{padding-top:34px}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Page">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><span class="monogram" aria-hidden="true">AA</span><span class="name">Ahmad Alkhabore</span></a>
+    <div class="nav-links">
+      <a href="#what">What I do</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a class="nav-cta" href="#contact">Contact me</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-in">
+    <div>
+      <span class="avail"><span class="dot" aria-hidden="true"></span> Open to fully remote roles worldwide · Available to start immediately</span>
+      <h1>Ahmad <span class="line2 grad-text">Alkhabore</span></h1>
+      <p class="role-line"><span class="sr-only">Senior QA Engineer and Technical Writer of Business Analysis.</span><span aria-hidden="true"><span class="prefix">I am a </span><span id="rotator">Senior QA Engineer</span></span></p>
+      <p class="lede">I help product teams ship software they can trust. For <strong>5+ years</strong> I have tested web and mobile products, turned messy business needs into clear requirements, and built the test strategies that catch critical defects <strong>before your users do</strong> — working remotely with teams in the UAE, Türkiye, and Germany.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:ahmadalkhabore40@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg> Email me</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/ahmad-alkhabore-539444270" target="_blank" rel="noopener">LinkedIn profile <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="#experience">See my experience</a>
+      </div>
+      <div class="hero-meta">
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Damascus, Syria · Remote worldwide</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> US &amp; EU working hours OK</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20 15.3 15.3 0 0 1 0-20Z"/></svg> English proficient · Arabic native</span>
+      </div>
+    </div>
+
+    <aside class="panel" aria-label="Quality at a glance">
+      <div class="panel-head">
+        <span class="t"><span class="dots" aria-hidden="true"><i style="background:#ff6b6b"></i><i style="background:#ffb454"></i><i style="background:#2ee6a8"></i></span> Quality, at a glance</span>
+        <span class="pass">RELEASE-READY</span>
+      </div>
+      <div class="check">
+        <span class="tick" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <div><b>Test strategy &amp; planning</b><span>Coverage planned around risk, not guesswork — test plans, scenarios, and release readiness.</span></div>
+        <span class="st" aria-hidden="true">PASS</span>
+      </div>
+      <div class="check">
+        <span class="tick" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <div><b>Functional, regression &amp; exploratory testing</b><span>Web and mobile workflows tested the way real users actually use them.</span></div>
+        <span class="st" aria-hidden="true">PASS</span>
+      </div>
+      <div class="check">
+        <span class="tick" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <div><b>API &amp; backend testing</b><span>Defects found below the surface, documented with evidence developers can act on.</span></div>
+        <span class="st" aria-hidden="true">PASS</span>
+      </div>
+      <div class="check">
+        <span class="tick" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <div><b>Requirements &amp; business analysis</b><span>The bridge between clients, product owners, and developers — clear specs, fewer surprises.</span></div>
+        <span class="st" aria-hidden="true">PASS</span>
+      </div>
+      <div class="gate" aria-hidden="true">
+        <div class="gate-row"><span>RELEASE GATE</span><b>ALL CHECKS PASSED</b></div>
+        <div class="bar"><i></i></div>
+      </div>
+      <div class="panel-metrics">
+        <div class="metric"><b class="grad-text">+20%</b><span>test coverage improvement at Pancode</span></div>
+        <div class="metric"><b class="grad-text">−40%</b><span>critical bug backlog at Pancode</span></div>
+      </div>
+    </aside>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="mq-track">
+    <div class="mq-set">
+      <span>Test Strategy</span><i>✦</i><span>Manual Testing</span><i>✦</i><span>Business Analysis</span><i>✦</i><span>API Testing</span><i>✦</i><span>Regression Testing</span><i>✦</i><span>Requirements Analysis</span><i>✦</i><span>Exploratory Testing</span><i>✦</i><span>Technical Writing</span><i>✦</i><span>Playwright / TypeScript</span><i>✦</i><span>UAT</span><i>✦</i><span>Defect Management</span><i>✦</i><span>Agile</span><i>✦</i>
+    </div>
+    <div class="mq-set">
+      <span>Test Strategy</span><i>✦</i><span>Manual Testing</span><i>✦</i><span>Business Analysis</span><i>✦</i><span>API Testing</span><i>✦</i><span>Regression Testing</span><i>✦</i><span>Requirements Analysis</span><i>✦</i><span>Exploratory Testing</span><i>✦</i><span>Technical Writing</span><i>✦</i><span>Playwright / TypeScript</span><i>✦</i><span>UAT</span><i>✦</i><span>Defect Management</span><i>✦</i><span>Agile</span><i>✦</i>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="stats" aria-label="Highlights">
+    <div class="stat rv"><b><span data-count="5">5</span><em>+</em> years</b><span>in QA, testing &amp; technical business analysis</span></div>
+    <div class="stat rv" style="--d:.08s"><b><span data-count="3">3</span> countries</b><span>remote teams — UAE, Türkiye &amp; Germany</span></div>
+    <div class="stat rv" style="--d:.16s"><b>+<span data-count="20">20</span><em>%</em></b><span>test coverage improvement at Pancode</span></div>
+    <div class="stat rv" style="--d:.24s"><b>−<span data-count="40">40</span><em>%</em></b><span>critical bug backlog at Pancode</span></div>
+  </div>
+
+  <div class="statement rv">
+    <p><span class="dim">Most defects are born in unclear requirements,</span> not in code. <span class="grad-text">I fix both.</span></p>
+  </div>
+
+  <section id="what">
+    <div class="sec-head rv">
+      <p class="sec-index">01 · WHAT I DO</p>
+      <h2>One hire, <span class="grad-text">both sides</span> of quality</h2>
+      <p class="sub">I clarify what should be built, then I verify that it was built right — so your team ships once, with confidence.</p>
+    </div>
+    <div class="bento">
+      <article class="service s-a rv">
+        <span class="ghost-num" aria-hidden="true">01</span>
+        <div class="ic ic-mint" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>QA leadership &amp; test strategy</h3>
+        <p>Leading and coordinating QA across projects and releases: test strategies, test plans, coverage reviews, defect prioritisation, and release-readiness decisions your team can stand behind. At Maids.cc I owned quality across projects and software releases end to end.</p>
+      </article>
+      <article class="service s-b rv" style="--d:.08s">
+        <span class="ghost-num" aria-hidden="true">02</span>
+        <div class="ic ic-cyan" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+        <h3>Manual, exploratory &amp; regression testing</h3>
+        <p>Deep functional testing of web and mobile workflows, UAT support, and regression suites that protect every release — with clear bug reports, screenshots, and video evidence.</p>
+      </article>
+      <article class="service s-c rv">
+        <span class="ghost-num" aria-hidden="true">03</span>
+        <div class="ic ic-violet" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></div>
+        <h3>API, backend &amp; automation support</h3>
+        <p>API and backend testing plus test automation with Playwright / TypeScript at a solid intermediate level, backed by Python, C#, Dart, and C/C++ foundations.</p>
+      </article>
+      <article class="service s-d rv" style="--d:.08s">
+        <span class="ghost-num" aria-hidden="true">04</span>
+        <div class="ic ic-amber" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>
+        <h3>Business analysis &amp; technical writing</h3>
+        <p>Gathering client feedback, translating business problems into structured requirements, breaking them into development-ready tasks, and keeping clients, product owners, and developers aligned — the work that prevents defects before a line of code is written.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="sec-head rv">
+      <p class="sec-index">02 · EXPERIENCE</p>
+      <h2>Where I have <span class="grad-text">done the work</span></h2>
+      <p class="sub">Remote roles with international product teams, from hands-on testing to leading quality across releases.</p>
+    </div>
+    <div class="timeline">
+      <article class="job rv">
+        <div class="job-top"><span class="job-when">2024 — 2026</span><span class="job-where">UAE · Remote</span></div>
+        <h3>Technical Writer of Business Analysis &amp; Senior QA Engineer</h3>
+        <div class="org grad-text">Maids.cc</div>
+        <p class="org-note">The UAE's largest employer and visa issuer, with 16,000+ employees and a top government-endorsed service platform.</p>
+        <ul>
+          <li>Led and coordinated <strong>quality assurance across projects and software releases</strong>, owning test strategies, test plans, and QA processes.</li>
+          <li>Reviewed test cases, scenarios, and execution results to guarantee <strong>adequate coverage</strong> before release.</li>
+          <li>Oversaw defect identification, classification, prioritisation, tracking, and resolution, and drove continuous improvement in testing and release readiness.</li>
+          <li>As business analyst in the Sales and Complaint Management teams, translated client feedback and business problems into <strong>clear, actionable requirements</strong> and development-ready tasks.</li>
+          <li>Acted as the communication bridge between clients, product owners, and developers; also delivered functional testing with the Visa team, including detailed test reporting.</li>
+        </ul>
+        <div class="chips"><span class="chip">QA leadership</span><span class="chip">Business analysis</span><span class="chip">UAT</span><span class="chip">Defect management</span><span class="chip">Technical writing</span></div>
+      </article>
+
+      <article class="job rv">
+        <div class="job-top"><span class="job-when">OCT 2023 — MAY 2024</span><span class="job-where">Istanbul, Türkiye · Remote</span></div>
+        <h3>QA Specialist</h3>
+        <div class="org grad-text">Pancode</div>
+        <p class="org-note">IT company building smart-technology solutions.</p>
+        <ul>
+          <li>Championed detailed test strategies and plans that <strong>improved test coverage by 20%</strong> and <strong>reduced the critical bug backlog by 40%</strong>.</li>
+          <li>Created and executed test cases across scenarios and conditions, and maintained test documentation.</li>
+          <li>Analysed test results and collaborated with engineers to resolve software issues and improve QA processes.</li>
+        </ul>
+        <div class="chips"><span class="chip">Test strategy</span><span class="chip">Test case design</span><span class="chip">Test documentation</span></div>
+      </article>
+
+      <article class="job rv">
+        <div class="job-top"><span class="job-when">SEP 2021 — OCT 2023</span><span class="job-where">Germany · Remote</span></div>
+        <h3>Test Engineer</h3>
+        <div class="org grad-text">Yolo GmbH</div>
+        <p class="org-note">Health-tech company revolutionising clinic management and the patient experience.</p>
+        <ul>
+          <li>Tested <strong>web and Android applications</strong> against product requirements and development specifications.</li>
+          <li>Executed functional testing to surface defects and unexpected behaviour early.</li>
+          <li>Documented and classified bugs with screenshots and video recordings, and prepared reports for the development team.</li>
+          <li>Worked with developers to investigate, reproduce, and resolve defects.</li>
+        </ul>
+        <div class="chips"><span class="chip">Web testing</span><span class="chip">Android testing</span><span class="chip">Bug reporting</span><span class="chip">Healthcare</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="sec-head rv">
+      <p class="sec-index">03 · PROJECTS</p>
+      <h2>Products I have <span class="grad-text">tested</span></h2>
+      <p class="sub">Web and mobile applications across reservation systems, e-commerce, marketing platforms, and freelance products.</p>
+    </div>
+    <div class="filters rv" role="group" aria-label="Filter projects by type">
+      <button class="filter" type="button" data-filter="all" aria-pressed="true">All projects</button>
+      <button class="filter" type="button" data-filter="reservation" aria-pressed="false">Reservation</button>
+      <button class="filter" type="button" data-filter="ecommerce" aria-pressed="false">E-commerce</button>
+      <button class="filter" type="button" data-filter="marketing" aria-pressed="false">Marketing</button>
+      <button class="filter" type="button" data-filter="freelance" aria-pressed="false">Freelance</button>
+    </div>
+    <div class="projects" id="projectGrid">
+      <article class="project" data-cat="reservation"><span class="num">01</span><span class="cat">Reservation system</span><h3>Comfyria</h3><p>Booking workflows tested end to end for correctness and usability.</p></article>
+      <article class="project" data-cat="reservation"><span class="num">02</span><span class="cat">Reservation system</span><h3>Yolo</h3><p>Clinic management and patient-experience platform — web and Android.</p></article>
+      <article class="project" data-cat="ecommerce"><span class="num">03</span><span class="cat">E-commerce</span><h3>Shazarat</h3><p>Storefront and checkout flows verified across user journeys.</p></article>
+      <article class="project" data-cat="ecommerce"><span class="num">04</span><span class="cat">E-commerce</span><h3>US</h3><p>Commerce application testing, functional and regression.</p></article>
+      <article class="project" data-cat="ecommerce"><span class="num">05</span><span class="cat">E-commerce</span><h3>NAzike</h3><p>Product, cart, and order workflows checked for defects.</p></article>
+      <article class="project" data-cat="ecommerce"><span class="num">06</span><span class="cat">E-commerce</span><h3>Yo-Reach</h3><p>Commerce platform testing across web workflows.</p></article>
+      <article class="project" data-cat="marketing"><span class="num">07</span><span class="cat">Marketing platform</span><h3>Sekkara</h3><p>Campaign and platform features tested against requirements.</p></article>
+      <article class="project" data-cat="marketing"><span class="num">08</span><span class="cat">Marketing platform</span><h3>VLP</h3><p>Marketing platform quality assurance and defect tracking.</p></article>
+      <article class="project" data-cat="freelance"><span class="num">09</span><span class="cat">Freelance</span><h3>Aljal · Free Delivery</h3><p>Freelance product testing — functional checks and bug reporting.</p></article>
+      <article class="project" data-cat="freelance"><span class="num">10</span><span class="cat">Freelance</span><h3>Green · Vroom</h3><p>Freelance web and mobile testing engagements.</p></article>
+      <article class="project" data-cat="freelance"><span class="num">11</span><span class="cat">Freelance</span><h3>Zoors · UFM</h3><p>Freelance testing projects delivered with documented results.</p></article>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="sec-head rv">
+      <p class="sec-index">04 · HOW I WORK</p>
+      <h2>From messy brief to <span class="grad-text">confident release</span></h2>
+    </div>
+    <div class="process">
+      <div class="step rv"><div class="n">01</div><h3>Clarify the requirement</h3><p>Client feedback and business problems become structured, testable requirements everyone agrees on.</p></div>
+      <div class="step rv" style="--d:.08s"><div class="n">02</div><h3>Plan around risk</h3><p>Test strategy and coverage focused where failure would hurt users and the business most.</p></div>
+      <div class="step rv" style="--d:.16s"><div class="n">03</div><h3>Test &amp; report with evidence</h3><p>Functional, regression, exploratory, and API testing — defects documented so developers can act fast.</p></div>
+      <div class="step rv" style="--d:.24s"><div class="n">04</div><h3>Release with confidence</h3><p>Coverage reviewed, defects prioritised, readiness decided on evidence — not hope.</p></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="sec-head rv">
+      <p class="sec-index">05 · SKILLS</p>
+      <h2>My <span class="grad-text">toolkit</span></h2>
+    </div>
+    <div class="skill-grid">
+      <div class="skill-col rv">
+        <h3><i style="background:var(--mint)" aria-hidden="true"></i>Testing &amp; quality</h3>
+        <div class="tags">
+          <span class="tag">Manual testing</span><span class="tag">Functional testing</span><span class="tag">Regression testing</span>
+          <span class="tag">Exploratory testing</span><span class="tag">Test planning</span><span class="tag">Test strategy</span>
+          <span class="tag">Test case design</span><span class="tag">Test execution</span><span class="tag">Defect management</span>
+          <span class="tag">Bug tracking</span><span class="tag">Test reporting</span><span class="tag">UAT</span>
+        </div>
+      </div>
+      <div class="skill-col rv" style="--d:.08s">
+        <h3><i style="background:var(--cyan)" aria-hidden="true"></i>Technical</h3>
+        <div class="tags">
+          <span class="tag">API testing</span><span class="tag">Backend testing</span><span class="tag">Test automation</span>
+          <span class="tag">Playwright / TypeScript</span><span class="tag">Python</span><span class="tag">C#</span>
+          <span class="tag">Dart</span><span class="tag">C / C++</span><span class="tag">SDLC</span><span class="tag">Agile</span>
+        </div>
+      </div>
+      <div class="skill-col rv" style="--d:.16s">
+        <h3><i style="background:var(--violet)" aria-hidden="true"></i>Analysis &amp; collaboration</h3>
+        <div class="tags">
+          <span class="tag">Requirements analysis</span><span class="tag">System analysis</span><span class="tag">Technical writing</span>
+          <span class="tag">Cross-functional collaboration</span><span class="tag">Problem solving</span>
+          <span class="tag">Analytical thinking</span><span class="tag">Attention to detail</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="sec-head rv">
+      <p class="sec-index">06 · BACKGROUND</p>
+      <h2>Education &amp; <span class="grad-text">languages</span></h2>
+    </div>
+    <div class="two">
+      <div class="card edu rv">
+        <p class="big">BSc, Communication Engineering</p>
+        <h3>Higher Institute for Applied Science and Technology</h3>
+        <p>Damascus, Syria · 2015 – 2022. An engineering foundation behind the analytical, systems-level way I approach software quality.</p>
+        <span class="gpa"><b>3.5 / 4.0</b><span>GPA</span></span>
+      </div>
+      <div class="card rv" style="--d:.08s">
+        <h3>Languages &amp; working style</h3>
+        <div class="lang"><b>English</b><span>Proficient — daily working language with international teams</span></div>
+        <div class="lang"><b>Arabic</b><span>Native</span></div>
+        <div class="lang"><b>Working style</b><span>Fully remote · US &amp; EU hours OK · contractor or full-time</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="contact rv" id="contact">
+    <p class="sec-index">07 · LET'S TALK</p>
+    <h2>Need a QA engineer who also <span class="grad-text">speaks business?</span></h2>
+    <p class="lead">I am available to start immediately for fully remote roles worldwide — as a contractor or full-time. Send me a message and I will reply with my CV and availability.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="mailto:ahmadalkhabore40@gmail.com?subject=Opportunity%20for%20Ahmad%20Alkhabore%20%E2%80%94%20Senior%20QA%20Engineer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg> ahmadalkhabore40@gmail.com</a>
+      <button class="btn btn-ghost" type="button" id="copyEmail">Copy email</button>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/ahmad-alkhabore-539444270" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a class="btn btn-ghost" href="tel:+963938593078"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +963 938 593 078</a>
+    </div>
+    <p class="copy-note" id="copyNote" role="status" aria-live="polite"></p>
+  </div>
+
+  <footer>
+    <span>© <span id="year">2026</span> Ahmad Alkhabore · Senior QA Engineer &amp; Technical Writer of Business Analysis</span>
+    <span><a href="mailto:ahmadalkhabore40@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/ahmad-alkhabore-539444270" target="_blank" rel="noopener">LinkedIn</a> · Damascus, Syria (remote worldwide)</span>
+  </footer>
+</main>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  document.getElementById('year').textContent = new Date().getFullYear();
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* rotating role titles */
+  var roles = ['Senior QA Engineer','Technical Writer of Business Analysis','Test Strategist','Requirements Analyst'];
+  var rot = document.getElementById('rotator'), ri = 0;
+  if (rot && !reduced) {
+    setInterval(function(){
+      rot.classList.add('swap');
+      setTimeout(function(){
+        ri = (ri + 1) % roles.length;
+        rot.textContent = roles[ri];
+        rot.classList.remove('swap');
+      }, 330);
+    }, 2800);
+  }
+
+  /* hero spotlight + card glow tracking */
+  function track(el){
+    el.addEventListener('pointermove', function(e){
+      var r = el.getBoundingClientRect();
+      el.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
+      el.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
+    });
+  }
+  var hero = document.querySelector('.hero');
+  if (hero && !reduced) track(hero);
+  document.querySelectorAll('.service').forEach(function(s){ if (!reduced) track(s); });
+
+  /* scroll reveal */
+  var revealEls = document.querySelectorAll('.rv');
+  if ('IntersectionObserver' in window && !reduced) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* animated counters */
+  function countUp(el){
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    if (reduced || !target) { el.textContent = target; return; }
+    var start = null, dur = 1300;
+    function step(ts){
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased);
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll('[data-count]');
+  if ('IntersectionObserver' in window) {
+    var cio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) { countUp(en.target); cio.unobserve(en.target); }
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(function(el){ cio.observe(el); });
+  } else {
+    counters.forEach(countUp);
+  }
+
+  /* project filters */
+  var filters = document.querySelectorAll('.filter');
+  var projects = document.querySelectorAll('#projectGrid .project');
+  filters.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filters.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter'), shown = 0;
+      projects.forEach(function(p){
+        var show = (f === 'all' || p.getAttribute('data-cat') === f);
+        p.hidden = !show;
+        if (show) {
+          p.style.animation = 'none';
+          void p.offsetWidth;
+          p.style.animation = '';
+          p.style.animationDelay = (shown * 0.06) + 's';
+          shown++;
+        }
+      });
+    });
+  });
+
+  /* copy email */
+  var copyBtn = document.getElementById('copyEmail');
+  var note = document.getElementById('copyNote');
+  copyBtn.addEventListener('click', function(){
+    var email = 'ahmadalkhabore40@gmail.com';
+    function done(){ note.textContent = 'Email copied: ' + email; }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = email; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ note.textContent = 'My email is ' + email; }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(done, fallback);
+    } else { fallback(); }
+  });
+})();
+</script>
+</body>
+</html>
